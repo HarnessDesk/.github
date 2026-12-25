@@ -1,51 +1,56 @@
-<div align="center">
+<h3 align="center">Where your agents work, whoever made them.</h3>
 
-### Where your agents work, whoever made them.
+<p align="center">
+  Run Codex, Claude Code, Grok Build and other coding agents in one Mac app.<br/>
+  Race two on a task, have one review another, and decide what merges.
+</p>
 
-Run Codex, Claude Code, Cursor and OpenCode as one team on your Mac:<br/>
-one agent writes, an agent from another vendor reviews, and you approve the merge.
+<h4 align="center"><a href="https://github.com/HarnessDesk/HarnessDesk/releases/latest"><ins>Download</ins></a> · <a href="https://github.com/HarnessDesk/HarnessDesk/blob/main/docs/README.md"><ins>Docs</ins></a> · <a href="https://harnessdesk.app"><ins>harnessdesk.app</ins></a></h4>
 
-[**Download for macOS**](https://github.com/HarnessDesk/HarnessDesk/releases/latest) &nbsp;·&nbsp;
-[Documentation](https://github.com/HarnessDesk/HarnessDesk/blob/main/docs/README.md) &nbsp;·&nbsp;
-[harnessdesk.app](https://harnessdesk.app)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (min-width: 641px) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-race-dark.webp" />
+    <source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-race-dark-still.webp" />
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-race-narrow-dark.webp" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-race-narrow-dark-still.webp" />
+    <source media="(max-width: 640px) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-race-narrow-light.webp" />
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-race-narrow-light-still.webp" />
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-race-light.webp" />
+    <img src="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-race-light-still.webp" width="100%" alt="Two agents race on one brief, side by side. Codex builds Sky Rally, a stunt plane over an alpine lake. Claude Code builds Ninth Wave, an axolotl surfing a giant wave. Each game plays itself in a browser of its own. The judge picks Ninth Wave, and a person presses Merge." />
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/bd5833237e7a319e162f1ca74d589b7309f0c5bf/docs/images/app/readme-race-dark.webp" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/bd5833237e7a319e162f1ca74d589b7309f0c5bf/docs/images/app/readme-race-dark-poster.png" />
-  <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/bd5833237e7a319e162f1ca74d589b7309f0c5bf/docs/images/app/readme-race-light.webp" />
-  <img src="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/bd5833237e7a319e162f1ca74d589b7309f0c5bf/docs/images/app/readme-race-light-poster.png" width="840" alt="Side by side: Codex on Astra 6.3 and Claude Code on Opus 5.6 each build a 3D game that plays itself, in a browser of their own. Both start as grey blocks. Codex finishes Sky Rally, a stunt plane over an alpine lake; Claude Code finishes Ninth Wave, an axolotl surfing a giant wave. The judge picks Ninth Wave, and a person presses Merge." />
-</picture>
+<p align="center">Two agents, one brief, a browser each. The judge picks; you merge.</p>
 
-<sub>Two agents, one brief, a browser each. Both games are exactly as the agents wrote them. The judge picks; you merge.<br/>A race between two vendors starts from the command line today; in the app, Side by side races Codex agents.</sub>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/agents-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/agents-narrow-dark.svg" />
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/agents-narrow-light.svg" />
+    <img src="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/agents-light.svg" width="912" alt="Codex, Claude Code, Grok Build (formerly Cursor), Gemini CLI, DeepSeek Harness, GitHub Copilot, OpenCode, Cline, Windsurf, Antigravity, Kiro, Kilo Code, Devin, Trae, Amp, CodeBuddy, Goose, Hermes, Junie, Pi, Poolside, Qoder and OpenClaw" />
+  </picture>
+</p>
 
-<br/>
+<p align="center">…or any agent that speaks ACP. Each keeps its own sign-in and plan.</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/bd5833237e7a319e162f1ca74d589b7309f0c5bf/docs/images/agents-dark.svg" />
-  <img src="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/bd5833237e7a319e162f1ca74d589b7309f0c5bf/docs/images/agents-light.svg" width="800" alt="The coding agents HarnessDesk runs, from Codex, Claude Code and Cursor to any agent that speaks ACP." />
-</picture>
+### Have a second agent read every change
 
-<sub>…or any agent that speaks ACP.</sub>
+Codex writes, your tests run, Claude Code reviews, and the merge waits for you.
 
-### Agents that check each other
-
-Codex writes, Claude Code reviews, and a failed check goes back to be fixed. You decide the merge.
-
-<picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/bd5833237e7a319e162f1ca74d589b7309f0c5bf/docs/images/app/readme-run-dark.webp" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/bd5833237e7a319e162f1ca74d589b7309f0c5bf/docs/images/app/readme-run-dark-poster.png" />
-  <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/bd5833237e7a319e162f1ca74d589b7309f0c5bf/docs/images/app/readme-run-light.webp" />
-  <img src="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/bd5833237e7a319e162f1ca74d589b7309f0c5bf/docs/images/app/readme-run-light-poster.png" width="840" alt="The path a Run took: Codex writes, a check passes, Claude Code reviews and asks for a change, Codex fixes it, Claude Code approves, the change lands, and the last step waits for you." />
-</picture>
-
-</div>
-
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (min-width: 641px) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-team-dark.webp" />
+    <source media="(prefers-color-scheme: dark) and (min-width: 641px)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-team-dark-still.webp" />
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-team-narrow-dark.webp" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-team-narrow-dark-still.webp" />
+    <source media="(max-width: 640px) and (prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-team-narrow-light.webp" />
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-team-narrow-light-still.webp" />
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-team-light.webp" />
+    <img src="https://raw.githubusercontent.com/HarnessDesk/HarnessDesk/67f46e3e8d5d9db4ce56bc0e5250cfd1ac597315/docs/images/app/readme-team-light-still.webp" width="100%" alt="A Team adds a waitlist to a booking app. Codex writes it, the tests pass, Claude Code reviews it and asks for one change, Codex repairs it, Claude Code approves, and the last step, Merge, waits for you." />
+  </picture>
+</p>
 
 ### What's here
 
-**[HarnessDesk](https://github.com/HarnessDesk/HarnessDesk)**, the desk itself. One macOS app where your coding agents work as a Team on one board. A Flow sets who writes, who reviews, which checks run and where you step in; every Run keeps the route it took. Skills and MCP servers across every agent sit in one Library, and one Dashboard shows what the work cost and what each plan has left.
-
-- **No new bill.** HarnessDesk is free. Each agent keeps its own sign-in and the plan you already pay for.
-- **On your machine.** Agents work in your own folders, and HarnessDesk keeps its records on your Mac. Each agent talks to its own provider, as it always did.
-- **Read it before you trust it.** Every line is open under the MIT license.
+- **[HarnessDesk](https://github.com/HarnessDesk/HarnessDesk)**, the app. Free and open source, with no account needed and no analytics.
+- **[harnessdesk-plugins](https://github.com/HarnessDesk/harnessdesk-plugins)**, plugins for the app, and the ones that let Claude Code and Codex [start a task in it](https://github.com/HarnessDesk/harnessdesk-plugins/tree/main/assistants). <sup>Beta</sup>

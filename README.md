@@ -9,5 +9,6 @@ security policy, issue templates) live in
 [HarnessDesk/HarnessDesk](https://github.com/HarnessDesk/HarnessDesk), which is
 also where the product itself is.
 
-The screenshots the profile links are hot-linked from that repository's `main`,
-so they stay in step with the app rather than drifting in a second copy.
+The profile's words and pictures are the HarnessDesk README's, shorter. The pictures
+are linked at one commit of that repository, so change the commit here when the
+README gets new ones.
